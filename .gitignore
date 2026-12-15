@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Dataset (local corpus)
+data/
+Data/
+
+# Large model checkpoints, caches, videos, and debug outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.mkv
+artifacts/debug/
+artifacts/grounding_test/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

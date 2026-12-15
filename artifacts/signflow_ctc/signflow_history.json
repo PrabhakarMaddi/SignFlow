@@ -1,0 +1,252 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 5.728511889775594,
+    "val_loss": 4.995607217152913,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.000498068101822047
+  },
+  {
+    "epoch": 2,
+    "train_loss": 5.043710136413575,
+    "val_loss": 4.950667381286621,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.0004923028744765145
+  },
+  {
+    "epoch": 3,
+    "train_loss": 4.970502281188965,
+    "val_loss": 4.820518175760905,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.00048279523904262153
+  },
+  {
+    "epoch": 4,
+    "train_loss": 4.833414276440938,
+    "val_loss": 4.737860560417175,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.0004696951366107465
+  },
+  {
+    "epoch": 5,
+    "train_loss": 4.731486328442892,
+    "val_loss": 4.688496907552083,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.0004532091636218621
+  },
+  {
+    "epoch": 6,
+    "train_loss": 4.693433777491252,
+    "val_loss": 4.573891282081604,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.0004335973137182458
+  },
+  {
+    "epoch": 7,
+    "train_loss": 4.590759666760762,
+    "val_loss": 4.524097402890523,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.00041116887748842893
+  },
+  {
+    "epoch": 8,
+    "train_loss": 4.523862564563752,
+    "val_loss": 4.480395595232646,
+    "val_ter": 1.0,
+    "val_substitutions": 0,
+    "val_insertions": 0,
+    "val_deletions": 330,
+    "lr": 0.00038627756476985407
+  },
+  {
+    "epoch": 9,
+    "train_loss": 4.392828051249186,
+    "val_loss": 4.450953086217244,
+    "val_ter": 0.9696969696969697,
+    "val_substitutions": 5,
+    "val_insertions": 0,
+    "val_deletions": 315,
+    "lr": 0.00035931592643344274
+  },
+  {
+    "epoch": 10,
+    "train_loss": 4.245013133684794,
+    "val_loss": 4.398372709751129,
+    "val_ter": 0.9727272727272728,
+    "val_substitutions": 7,
+    "val_insertions": 0,
+    "val_deletions": 314,
+    "lr": 0.00033070916362186204
+  },
+  {
+    "epoch": 11,
+    "train_loss": 4.032765650749207,
+    "val_loss": 4.557980875174205,
+    "val_ter": 0.9545454545454546,
+    "val_substitutions": 21,
+    "val_insertions": 0,
+    "val_deletions": 294,
+    "lr": 0.0003009084220735025
+  },
+  {
+    "epoch": 12,
+    "train_loss": 3.786002818743388,
+    "val_loss": 4.428820212682088,
+    "val_ter": 0.9575757575757575,
+    "val_substitutions": 27,
+    "val_insertions": 0,
+    "val_deletions": 289,
+    "lr": 0.00027038367728468175
+  },
+  {
+    "epoch": 13,
+    "train_loss": 3.5516434987386067,
+    "val_loss": 4.549631953239441,
+    "val_ter": 0.9515151515151515,
+    "val_substitutions": 46,
+    "val_insertions": 0,
+    "val_deletions": 268,
+    "lr": 0.00023961632271531818
+  },
+  {
+    "epoch": 14,
+    "train_loss": 3.273991898695628,
+    "val_loss": 4.702722827593486,
+    "val_ter": 0.9454545454545454,
+    "val_substitutions": 113,
+    "val_insertions": 1,
+    "val_deletions": 198,
+    "lr": 0.00020909157792649744
+  },
+  {
+    "epoch": 15,
+    "train_loss": 3.0258991996447246,
+    "val_loss": 4.634827295939128,
+    "val_ter": 0.9515151515151515,
+    "val_substitutions": 95,
+    "val_insertions": 0,
+    "val_deletions": 219,
+    "lr": 0.00017929083637813792
+  },
+  {
+    "epoch": 16,
+    "train_loss": 2.8159109512964884,
+    "val_loss": 4.7524441083272295,
+    "val_ter": 0.9454545454545454,
+    "val_substitutions": 90,
+    "val_insertions": 0,
+    "val_deletions": 222,
+    "lr": 0.00015068407356655717
+  },
+  {
+    "epoch": 17,
+    "train_loss": 2.632917110125224,
+    "val_loss": 4.784353216489156,
+    "val_ter": 0.9454545454545454,
+    "val_substitutions": 109,
+    "val_insertions": 0,
+    "val_deletions": 203,
+    "lr": 0.00012372243523014575
+  },
+  {
+    "epoch": 18,
+    "train_loss": 2.4737174193064373,
+    "val_loss": 4.7524919509887695,
+    "val_ter": 0.9545454545454546,
+    "val_substitutions": 121,
+    "val_insertions": 0,
+    "val_deletions": 194,
+    "lr": 9.8831122511571e-05
+  },
+  {
+    "epoch": 19,
+    "train_loss": 2.330469701687495,
+    "val_loss": 4.833088715871175,
+    "val_ter": 0.9393939393939394,
+    "val_substitutions": 109,
+    "val_insertions": 0,
+    "val_deletions": 201,
+    "lr": 7.640268628175422e-05
+  },
+  {
+    "epoch": 20,
+    "train_loss": 2.2267747620741525,
+    "val_loss": 4.755543688933055,
+    "val_ter": 0.9393939393939394,
+    "val_substitutions": 120,
+    "val_insertions": 0,
+    "val_deletions": 190,
+    "lr": 5.67908363781379e-05
+  },
+  {
+    "epoch": 21,
+    "train_loss": 2.133891600370407,
+    "val_loss": 4.838463147481282,
+    "val_ter": 0.9393939393939394,
+    "val_substitutions": 125,
+    "val_insertions": 0,
+    "val_deletions": 185,
+    "lr": 4.030486338925342e-05
+  },
+  {
+    "epoch": 22,
+    "train_loss": 2.056182438135147,
+    "val_loss": 4.8166229128837585,
+    "val_ter": 0.9303030303030303,
+    "val_substitutions": 123,
+    "val_insertions": 0,
+    "val_deletions": 184,
+    "lr": 2.720476095737842e-05
+  },
+  {
+    "epoch": 23,
+    "train_loss": 2.00487121740977,
+    "val_loss": 4.821447054545085,
+    "val_ter": 0.9303030303030303,
+    "val_substitutions": 130,
+    "val_insertions": 0,
+    "val_deletions": 177,
+    "lr": 1.7697125523485415e-05
+  },
+  {
+    "epoch": 24,
+    "train_loss": 1.9846572915712992,
+    "val_loss": 4.85697199900945,
+    "val_ter": 0.9363636363636364,
+    "val_substitutions": 129,
+    "val_insertions": 0,
+    "val_deletions": 180,
+    "lr": 1.1931898177952948e-05
+  },
+  {
+    "epoch": 25,
+    "train_loss": 1.9544145345687867,
+    "val_loss": 4.841698447863261,
+    "val_ter": 0.9363636363636364,
+    "val_substitutions": 136,
+    "val_insertions": 1,
+    "val_deletions": 172,
+    "lr": 1e-05
+  }
+]
